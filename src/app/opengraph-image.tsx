@@ -65,7 +65,7 @@ export default function OpenGraphImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
           <div style={{ fontSize: "34px", fontWeight: 500, color: "#fafafa" }}>
-            Keyb — Mechanical Keyboard
+            thekeyboardproject — Mechanical Keyboard
           </div>
           <div style={{ fontSize: "18px", color: "#a1a1aa" }}>
             made by Vignesh Durishetty

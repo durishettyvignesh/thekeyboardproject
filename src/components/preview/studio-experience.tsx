@@ -48,11 +48,11 @@ export function StudioExperience({
             <div
               role="heading"
               aria-level={1}
-              className="h-28 sm:h-32 w-full max-w-5xl"
+              className="h-32 sm:h-36 w-full max-w-5xl"
             >
               <TechText
                 text="The Keyboard Project"
-                fontFamily="Georgia, serif"
+                fontFamily='"Press Start 2P"'
                 fontSize={72}
                 fontWeight={500}
                 color="#ffffff"
@@ -62,8 +62,10 @@ export function StudioExperience({
                 intro="assemble"
               />
             </div>
-            <p className="text-xs uppercase tracking-[0.28em] text-zinc-500">
+            <p className="flex items-center gap-2 text-[10px] font-medium uppercase tracking-[0.22em] text-zinc-400">
+              <span aria-hidden="true" className="h-px w-8 bg-zinc-700" />
               by Vignesh Durishetty
+              <span aria-hidden="true" className="h-px w-8 bg-zinc-700" />
             </p>
             <p className="text-sm text-zinc-400 max-w-md">
               A minimal Keychron K2-inspired mechanical keyboard with real

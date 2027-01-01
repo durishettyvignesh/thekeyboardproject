@@ -9,7 +9,6 @@ import {
 import {
   DEFAULT_SOUND_URL,
   KeyboardSoundEngine,
-  SOUND_PACKS,
 } from "@/lib/keyboard-sound";
 import { triggerHapticFeedback } from "@/lib/haptics";
 import { TablerKeyIcon } from "@/components/icons/tabler-key-icons";
@@ -74,9 +73,6 @@ export function Keyboard({
     const engine = soundEngineRef.current;
     if (soundUrl) {
       engine.setActiveUrl(soundUrl);
-      if (SOUND_PACKS.some((pack) => pack.url === soundUrl)) {
-        engine.preloadAll(SOUND_PACKS.map((pack) => pack.url));
-      }
     }
   }, [enableSound, soundUrl]);
 
@@ -97,6 +93,7 @@ export function Keyboard({
   const emitInteraction = useCallback(
     (code: string, phase: "down" | "up", source: "physical" | "pointer") => {
       if (enableSoundRef.current && soundEngineRef.current) {
+        soundEngineRef.current.unlock();
         soundEngineRef.current.play(code, phase);
       }
       if (phase === "down" && enableHapticsRef.current) {
@@ -113,12 +110,7 @@ export function Keyboard({
       const code = event.code;
       if (!VALID_KEY_CODES.has(code)) return;
 
-      if (
-        code === "Space" &&
-        rootRef.current &&
-        document.activeElement instanceof HTMLElement &&
-        rootRef.current.contains(document.activeElement)
-      ) {
+      if (code === "Space") {
         event.preventDefault();
       }
 

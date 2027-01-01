@@ -352,21 +352,17 @@ export class KeyboardSoundEngine {
     return promise;
   }
 
-  /**
-   * Warm up additional sound URLs quietly in the background without changing the active sound.
-   */
-  preloadAll(urls: readonly string[]): void {
-    for (const url of urls) {
-      if (!this.cache.has(url) && !this.inFlight.has(url)) {
-        void this.preload(url, false);
-      }
-    }
-  }
-
   setActiveUrl(soundUrl: string): void {
     this.currentUrl = soundUrl;
     if (!this.cache.has(soundUrl)) {
       void this.preload(soundUrl);
+    }
+  }
+
+  unlock(): void {
+    const ctx = this.ensureContext();
+    if (ctx?.state === "suspended") {
+      void ctx.resume().catch(() => undefined);
     }
   }
 

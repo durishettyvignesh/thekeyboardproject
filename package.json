@@ -1,5 +1,5 @@
 {
-  "name": "keyb-recreation",
+  "name": "thekeyboardproject",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -9,6 +9,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
+    "@fontsource/press-start-2p": "^6.0.1",
     "clsx": "^2.1.1",
     "next": "^16.1.1",
     "react": "^19.2.3",
