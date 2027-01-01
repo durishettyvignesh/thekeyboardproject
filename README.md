@@ -66,13 +66,6 @@ Visit the production website: **[thekeyboardproject.vercel.app](https://thekeybo
 
 <img alt="The Keyboard Project showcase" src="docs/screenshots/implementation/current/home-desktop.png" width="100%">
 
-<br>
-
-<img alt="The Keyboard Project fullscreen playground" src="docs/screenshots/implementation/current/preview-desktop.png" width="100%">
-
-<br>
-
-<img alt="The Keyboard Project mobile view" src="docs/screenshots/implementation/current/home-mobile.png" width="390">
 
 </div>
 
