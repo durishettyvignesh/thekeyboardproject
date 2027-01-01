@@ -119,7 +119,7 @@ export default function Page() {
 
 ## Local Development
 
-```bash
+```bash`
 # Clone the repository
 git clone https://github.com/durishettyvignesh/thekeyboardproject.git
 
