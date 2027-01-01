@@ -73,15 +73,15 @@ Visit the production website:
 
 <div align="center">
 
-<img alt="The Keyboard Project showcase" src="docs/screenshots/implementation/home-desktop-top-1440.png" width="100%">
+<img alt="The Keyboard Project showcase" src="docs/screenshots/implementation/current/home-desktop.png" width="100%">
 
 <br>
 
-<img alt="The Keyboard Project fullscreen playground" src="docs/screenshots/implementation/preview-desktop-1440.png" width="100%">
+<img alt="The Keyboard Project fullscreen playground" src="docs/screenshots/implementation/current/preview-desktop.png" width="100%">
 
 <br>
 
-<img alt="The Keyboard Project mobile view" src="docs/screenshots/implementation/home-mobile-390.png" width="390">
+<img alt="The Keyboard Project mobile view" src="docs/screenshots/implementation/current/home-mobile.png" width="390">
 
 </div>
 
