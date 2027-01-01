@@ -48,12 +48,12 @@ export function StudioExperience({
             <div
               role="heading"
               aria-level={1}
-              className="h-16 sm:h-20 w-full max-w-3xl"
+              className="h-28 sm:h-32 w-full max-w-5xl"
             >
               <TechText
                 text="The Keyboard Project"
                 fontFamily="Georgia, serif"
-                fontSize={56}
+                fontSize={72}
                 fontWeight={500}
                 color="#ffffff"
                 accentColor="#ff764f"
