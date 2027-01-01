@@ -9,6 +9,7 @@ import { ThemeSwitcher } from "@/components/preview/theme-switcher";
 import { SoundSwitcher } from "@/components/preview/sound-switcher";
 import { AuraSwitcher } from "@/components/preview/aura-switcher";
 import { MaximizeIcon } from "@/components/icons/ui-icons";
+import TechText from "@/components/TechText";
 import { AURA_THEMES, type AuraId } from "@/lib/aura-themes";
 import type { KeyboardThemeName } from "@/lib/keyboard-themes";
 import { SOUND_PACKS, type SoundPackId } from "@/lib/keyboard-sound";
@@ -44,9 +45,26 @@ export function StudioExperience({
         <main className="max-w-4xl mx-auto space-y-16 md:space-y-24">
           {/* Hero */}
           <div className="flex flex-col items-center text-center gap-3">
-            <h1 className="font-serif text-5xl sm:text-6xl tracking-[-0.02em] text-white font-normal">
-              Keyb
-            </h1>
+            <div
+              role="heading"
+              aria-level={1}
+              className="h-16 sm:h-20 w-full max-w-3xl"
+            >
+              <TechText
+                text="The Keyboard Project"
+                fontFamily="Georgia, serif"
+                fontSize={56}
+                fontWeight={500}
+                color="#ffffff"
+                accentColor="#ff764f"
+                labels={false}
+                guides={false}
+                intro="assemble"
+              />
+            </div>
+            <p className="text-xs uppercase tracking-[0.28em] text-zinc-500">
+              by Vignesh Durishetty
+            </p>
             <p className="text-sm text-zinc-400 max-w-md">
               A minimal Keychron K2-inspired mechanical keyboard with real
               recorded sounds and optional haptics.
